@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart City Portal</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Link to your CSS file -->
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    
+    <!-- Optional Icons (Font Awesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-city"></i>
+            <h1>Smart City Portal</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a th:href="@{/}"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a th:href="@{/register}"><i class="fa-solid fa-user-plus"></i> Register</a></li>
+                <li><a th:href="@{/citizens}"><i class="fa-solid fa-users"></i> Citizens</a></li>
+                <li><a th:href="@{/about}"><i class="fa-solid fa-circle-info"></i> About</a></li>
+                <li><a th:href="@{/contact}"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main th:fragment="content">
+        <section class="hero">
+            <h2>Welcome to Smart City Portal 🌆</h2>
+            <p>Your one-stop solution for city management and citizen services.</p>
+            <a th:href="@{/register}" class="btn-primary">Get Started</a>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Smart City Portal | Designed for Smart Living 💡</p>
+    </footer>
+</body>
+</html>
+

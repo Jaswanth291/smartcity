@@ -1,0 +1,21 @@
+body {
+    background: linear-gradient(120deg, #e0f7fa, #e3f2fd);
+    min-height: 100vh;
+}
+
+.card {
+    border-radius: 15px;
+}
+
+.btn-primary {
+    background-color: #0069d9;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #004aad;
+}
+
+.table th, .table td {
+    vertical-align: middle;
+}
